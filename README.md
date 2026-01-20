@@ -132,15 +132,20 @@ User views historical changes and selects the best version.
 ### Backend
 
 cd backend
+
 npm install
+
 # Add your .env variables (MONGO_URI, JWT_SECRET, AI_API_KEY)
+
 node server.js
 
 
 ### Frontend
 
 cd frontend
+
 npm install
+
 npm run dev
 
 
